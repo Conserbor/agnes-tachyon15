@@ -1,0 +1,133 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:
+    radial-gradient(circle at top left,#0033a0,#00112d 40%,#000);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    background:rgba(0,51,160,.25);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,.15);
+    padding:40px;
+    text-align:center;
+}
+
+header h1{
+    font-size:4rem;
+    color:#ffd700;
+    text-shadow:0 0 20px #ffd700;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,.4);
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+    text-shadow:0 0 10px #ffd700;
+}
+
+.tarjeta{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(255,215,0,.3);
+}
+
+.imagen{
+    border-radius:20px;
+    overflow:hidden;
+    border:2px solid #ffd700;
+}
+
+#score{
+    font-size:40px;
+    font-weight:bold;
+    text-align:center;
+    color:#ffd700;
+    margin:20px;
+}
+.user-panel{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.user-panel button{
+    background:#0033a0;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.user-panel button:hover{
+    background:#ffd700;
+    color:black;
+    transform:scale(1.05);
+}
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    width:220px;
+    background:rgba(255,255,255,.08);
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid rgba(255,215,0,.3);
+}
+
+.stat h3{
+    color:#ffd700;
+    font-size:2rem;
+}
+.modal{
+    display:none;
+}
+
+.modal-content{
+    width:350px;
+    margin:auto;
+    background:#001d5c;
+    padding:25px;
+    border-radius:20px;
+}
+
+.modal-content input{
+    width:100%;
+    margin:10px 0;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+}
